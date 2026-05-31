@@ -159,7 +159,7 @@ async function callGemini(role) {
     : buildContentsForStudent();
 
   const body = {
-    system_instruction: { parts: [{ text: systemText }] },
+    systemInstruction: { parts: [{ text: systemText }] },
     contents: contents
   };
 
